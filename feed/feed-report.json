@@ -1,12 +1,16 @@
 {
-  "generated_at_utc": "2026-11-28T22:48:34.569732+00:00",
+  "generated_at_utc": "2026-11-29T23:09:20.979347+00:00",
   "source_inventory_url": "https://www.grandemotors.co.nz/vehicles",
-  "discovered_vehicle_count": 381,
-  "accepted_vehicle_count": 376,
-  "rejected_vehicle_count": 5,
+  "discovered_vehicle_count": 379,
+  "accepted_vehicle_count": 373,
+  "rejected_vehicle_count": 6,
   "request_failure_count": 0,
-  "elapsed_seconds": 106.63,
+  "elapsed_seconds": 124.44,
   "rejected": [
+    {
+      "url": "https://www.grandemotors.co.nz/vehicle/2018-Nissan-Note/13788",
+      "reason": "missing required field(s): price, image"
+    },
     {
       "url": "https://www.grandemotors.co.nz/vehicle/2018-Subaru-Impreza/13778",
       "reason": "missing required field(s): price, image"
