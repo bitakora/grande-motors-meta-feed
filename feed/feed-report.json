@@ -1,19 +1,23 @@
 {
-  "generated_at_utc": "2026-12-03T18:50:20.211186+00:00",
+  "generated_at_utc": "2026-12-04T23:56:10.453375+00:00",
   "source_inventory_url": "https://www.grandemotors.co.nz/vehicles",
-  "discovered_vehicle_count": 379,
-  "accepted_vehicle_count": 372,
-  "rejected_vehicle_count": 7,
+  "discovered_vehicle_count": 378,
+  "accepted_vehicle_count": 370,
+  "rejected_vehicle_count": 8,
   "request_failure_count": 0,
-  "elapsed_seconds": 117.01,
+  "elapsed_seconds": 117.48,
   "rejected": [
     {
-      "url": "https://www.grandemotors.co.nz/vehicle/2011-Toyota-Camry/13794",
+      "url": "https://www.grandemotors.co.nz/vehicle/2016-Toyota-Prius/13796",
       "reason": "missing required field(s): price, image"
     },
     {
       "url": "https://www.grandemotors.co.nz/vehicle/2010-Lexus-RX450h/13791",
       "reason": "missing required field(s): image"
+    },
+    {
+      "url": "https://www.grandemotors.co.nz/vehicle/2011-Toyota-Camry/13794",
+      "reason": "missing required field(s): price, image"
     },
     {
       "url": "https://www.grandemotors.co.nz/vehicle/2018-Nissan-Note/13788",
