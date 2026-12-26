@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-25T21:58:23.017001+00:00",
+  "generated_at_utc": "2026-12-26T20:53:01.537290+00:00",
   "source_inventory_url": "https://www.grandemotors.co.nz/vehicles",
   "discovered_vehicle_count": 356,
   "accepted_vehicle_count": 346,
   "rejected_vehicle_count": 10,
   "request_failure_count": 0,
-  "elapsed_seconds": 107.44,
+  "elapsed_seconds": 117.58,
   "rejected": [
     {
       "url": "https://www.grandemotors.co.nz/vehicle/2005-Honda-Accord/13823",
@@ -20,11 +20,11 @@
       "reason": "missing required field(s): price, image"
     },
     {
-      "url": "https://www.grandemotors.co.nz/vehicle/2016-Toyota-Prius/13796",
+      "url": "https://www.grandemotors.co.nz/vehicle/2011-Toyota-Camry/13794",
       "reason": "missing required field(s): price, image"
     },
     {
-      "url": "https://www.grandemotors.co.nz/vehicle/2011-Toyota-Camry/13794",
+      "url": "https://www.grandemotors.co.nz/vehicle/2016-Toyota-Prius/13796",
       "reason": "missing required field(s): price, image"
     },
     {
