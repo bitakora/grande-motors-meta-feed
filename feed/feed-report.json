@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-26T20:53:01.537290+00:00",
+  "generated_at_utc": "2026-12-27T21:28:02.111414+00:00",
   "source_inventory_url": "https://www.grandemotors.co.nz/vehicles",
-  "discovered_vehicle_count": 356,
-  "accepted_vehicle_count": 346,
+  "discovered_vehicle_count": 355,
+  "accepted_vehicle_count": 345,
   "rejected_vehicle_count": 10,
   "request_failure_count": 0,
-  "elapsed_seconds": 117.58,
+  "elapsed_seconds": 106.1,
   "rejected": [
     {
       "url": "https://www.grandemotors.co.nz/vehicle/2005-Honda-Accord/13823",
